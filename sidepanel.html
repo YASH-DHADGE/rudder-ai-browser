@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Rudder</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header>
+    <button id="back" class="icon" aria-label="Back to chat" title="Back" hidden></button>
+    <h1 id="title">New chat</h1>
+    <button id="new" class="icon" aria-label="New chat" title="New chat"></button>
+    <button id="history" class="icon" aria-label="Chat history" title="History"></button>
+    <button id="settings" class="icon" aria-label="Settings" title="Settings"></button>
+  </header>
+
+  <main id="chat">
+    <div id="scroll">
+      <div id="empty">
+        <img src="icons/128.png" alt="" width="44" height="44">
+        <h2 id="greeting">What can I do for you?</h2>
+        <div id="suggestions"></div>
+      </div>
+      <div id="log" aria-live="polite"></div>
+    </div>
+    <div id="dock">
+      <div id="approval" hidden></div>
+      <form id="composer">
+        <div id="context" title="The tab Rudder will start from"></div>
+        <textarea id="input" rows="1" placeholder="Ask Rudder to do something" aria-label="Message"></textarea>
+        <div class="bar">
+          <button type="button" id="mode" class="pill" aria-haspopup="menu"></button>
+          <span class="grow"></span>
+          <button type="button" id="model" class="pill" aria-haspopup="menu"></button>
+          <button type="submit" id="send" aria-label="Send" title="Send"></button>
+        </div>
+      </form>
+      <p id="fine"><span>Rudder can make mistakes. Watch it on important tasks.</span><span id="usage"></span></p>
+    </div>
+  </main>
+
+  <main id="view" hidden></main>
+  <div id="menu" role="menu" hidden></div>
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>

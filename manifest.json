@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Rudder",
+  "description": "An AI agent in your side panel that reads pages, controls tabs and does tasks with your own API key.",
+  "version": "0.1.0",
+  "minimum_chrome_version": "120",
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "Open Rudder"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+R" }
+    }
+  },
+  "permissions": ["sidePanel", "storage", "tabs", "tabGroups", "scripting", "debugger"],
+  "host_permissions": ["<all_urls>"]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "rudder-ai-browser",
+  "version": "0.1.0",
+  "description": "An AI agent in Chrome's side panel that reads pages, controls tabs and does tasks with your own API key.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

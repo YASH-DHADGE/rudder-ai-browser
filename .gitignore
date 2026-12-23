@@ -1,0 +1,10 @@
+node_modules/
+*.log
+.env*
+.DS_Store
+Thumbs.db
+
+# Packed extensions and their signing keys
+*.crx
+*.pem
+*.zip
